@@ -2,7 +2,7 @@
 # Deterministic definition-of-done checks: ruff and the test suite, run on exactly what's
 # being committed (the index), not on the files on disk.
 # Enable once per clone: git config core.hooksPath .githooks (Claude Code sessions do it for you).
-# Started from agents-config's templates/pre-commit-python; it's this repo's own to change.
+# Started from a template in Honza's private agent setup; it's this repo's own to change.
 set -uo pipefail
 
 # The virtual environment comes from the working tree's pyproject.toml and uv.lock, so those
