@@ -1,3 +1,3 @@
 # Agent instructions
 
-**Workflow:** github
+**Honza's Workflow:** github
