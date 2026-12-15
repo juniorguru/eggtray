@@ -1,5 +1,5 @@
 # Agent instructions
 
-**Honza's Workflow:** github
+**@honzajavorek's workflow:** github
 
-<!-- If you don't know what this line means, Honza's agent setup isn't loaded in this session: tell him before you change anything. -->
+<!-- If you don't know what this line means, @honzajavorek's agent setup isn't loaded in this session: tell him before you change anything. -->
