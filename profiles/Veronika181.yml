@@ -2,21 +2,27 @@ discord_id: 765916367911780352
 name: Veronika Ondrušová (roz. Obrtelová)
 location: Ostrava, Czech Republic
 email: veronika.obrtelova@seznam.cz
+looking_for: >-
+  QA Engineer / tester (junior–medior): manuální testování i automatizace
+  (Selenium, Playwright, API). Full remote, nebo hybrid v Olomouci či Ostravě.
 
 domains:
   - quality assurance
 
+experience:
+  - employee
+
 skills:
-  - frontend
-  - backend
-  - python
+  - testing
   - java
+  - playwright
+  - sql
+  - python
+  - javascript
+  - typescript
+  - git
   - html
   - css
-  - javascript
-  - sql
-  - git
-  - testing
 
 languages:
   - cs
